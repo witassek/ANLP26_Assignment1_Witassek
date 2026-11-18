@@ -1,0 +1,2 @@
+feature,accuracy,f1_nonoffensive,f1_offensive
+Surface-form unigrams,0.8193846153846154,0.9004916087472453,0.02329450915141431

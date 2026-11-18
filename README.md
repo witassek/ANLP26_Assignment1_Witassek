@@ -5,6 +5,8 @@
 
 ## Requirements
 
+Note: the complete data is to large for the upload. 
+
 - Python 3.10+
 - External Python packages: `numpy`, `pandas`, `matplotlib`, `nltk`, `spacy`
 - spaCy English pipeline: `en_core_web_sm`
